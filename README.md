@@ -7,6 +7,8 @@ environment lock is the yml file containing all the tools I loaded during conda 
 ###
 
 First I gitcloned IStar to get most of its files and the scripts it ran on.
+https://github.com/daviddaiweizhang/istar
+
 
 I then had to run the following
 mkdir -p checkpoints
